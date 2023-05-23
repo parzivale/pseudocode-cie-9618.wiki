@@ -1,8 +1,8 @@
 # List of Primitives
 
-* Integer
-* Real
-* Boolean
-* String
-* Char
-* Null
+* [[Integer]]
+* [[Real]]
+* [[Boolean]]
+* [[String]]
+* [[Char]]
+* [[Null]]
